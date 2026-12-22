@@ -3,3 +3,4 @@ pillow==10.4.0
 numpy==1.26.4
 imageio==2.34.2
 imageio-ffmpeg==0.5.1
+python-dotenv==1.0.1
